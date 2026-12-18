@@ -1,6 +1,6 @@
 # Tazzdel-Biwaire Supervision Sous-marine Card
 
-La centrale sous-marine **animée** de tazzdel. En carte Home Assistant, avec tes données en direct.
+La centrale sous-marine **animé**e de tazzdel. En carte Home Assistant, avec tes données en direct.
 
 ![Supervision Sous-marine](images/sous-marine.jpg)
 
